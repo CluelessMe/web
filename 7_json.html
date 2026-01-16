@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JSON and CSV Example</title>
+    <style>
+        body {
+            font-family: Arial;
+        }
+        div {
+            margin-bottom: 8px;
+        }
+    </style>
+</head>
+
+<body>
+
+<h3>Output</h3>
+
+<div id="o1"></div>
+<div id="o2"></div>
+<div id="o3"></div>
+<div id="o4"></div>
+
+<script>
+    // General JSON text with name and DOB
+    let jsonText = '{"name":"Rahul","dob":"2004-01-15"}';
+
+    // a) JSON text to JavaScript Object
+    let obj = JSON.parse(jsonText);
+    document.getElementById("o1").innerHTML =
+        "Name from JSON Object: " + obj.name;
+
+    // b) Convert JSON result into Date
+    let dateObj = new Date(obj.dob);
+    document.getElementById("o2").innerHTML =
+        "Date of Birth: " + dateObj.toDateString();
+
+    // c) JSON to CSV
+    let jsonArray = [obj];
+    let csv = "name,dob<br>";
+    jsonArray.forEach(item => {
+        csv += item.name + "," + item.dob + "<br>";
+    });
+
+    document.getElementById("o3").innerHTML =
+        "JSON to CSV:<br>" + csv;
+
+    // CSV to JSON
+    let csvText = "name,dob\nRahul,2004-01-15"; 
+    let lines = csvText.split("\n");
+    let jsonResult = [];
+
+    for (let i = 1; i < lines.length; i++) {
+        let data = lines[i].split(",");
+        jsonResult.push({ name: data[0], dob: data[1] });
+    }
+
+    document.getElementById("o4").innerHTML =
+        "CSV to JSON: " + JSON.stringify(jsonResult);
+</script>
+
+</body>
+</html>

@@ -1,0 +1,119 @@
+body {
+    background: linear-gradient(135deg, #d9f7f5, #fceabb);
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* Compact attractive box */
+#container {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(8px);
+    padding: 18px;
+    border-radius: 12px;
+    box-shadow: 0px 6px 16px rgba(0, 0, 0, 0.2);
+    min-width: 350px;
+    max-width: 500px;   /* keeps box smaller */
+    max-height: 80vh;   /* prevents page scroll */
+    overflow-y: auto;   /* if content too long, scroll inside box */
+}
+
+/* Caption */
+caption {
+    padding: 8px;
+    font-size: 1.3em;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 10px;
+    color: #2a3d66;
+}
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+table th {
+    text-align: left;
+    padding: 6px;
+    font-size: 0.9em;
+    color: #333;
+    font-weight: normal;
+}
+
+table td {
+    padding: 6px;
+}
+
+/* Inputs smaller & neat */
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="date"],
+input[type="number"],
+select,
+textarea {
+    width: 90%;
+    padding: 6px 8px;
+    border: 1px solid #bbb;
+    border-radius: 6px;
+    font-size: 0.9em;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #2a9d8f;
+    box-shadow: 0 0 3px rgba(42, 157, 143, 0.5);
+}
+
+/* Buttons compact */
+input[type="submit"],
+input[type="reset"] {
+    padding: 7px 15px;
+    border: none;
+    border-radius: 6px;
+    margin: 6px;
+    font-size: 0.9em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+input[type="submit"] {
+    background-color: #2a9d8f;
+    color: white;
+}
+
+input[type="reset"] {
+    background-color: #e76f51;
+    color: white;
+}
+
+input[type="submit"]:hover {
+    background-color: #21867a;
+}
+
+input[type="reset"]:hover {
+    background-color: #c94e3e;
+}
+
+/* Fieldset */
+fieldset {
+    border: 1px solid #aaa;
+    padding: 8px;
+    border-radius: 6px;
+    background: rgba(255, 255, 255, 0.5);
+    font-size: 0.85em;
+}
+
+legend {
+    font-weight: bold;
+    font-size: 0.9em;
+}

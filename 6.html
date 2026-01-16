@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>JS Calculator</title>
+    <style>
+        input[type=text]{
+            text-align: right;
+            padding-right: 10px;
+            width: 250px;
+            height: 50px;
+            background-color: #92ddf2;
+        }
+
+        input[type=reset]{
+            background-color: #ed4242ef;
+            width: 50px;
+            height: 50px;
+        }
+
+        input[type=button]{
+            width: 50px;
+            height: 50px;
+        }
+
+        .div-row{
+            text-align: center;
+            margin: 1%;
+        }
+
+        .div-footer{
+            text-align: center;
+            margin: 1%;
+            font-family: 'Courier New', Courier, monospace;
+            font-size: small;
+        }
+
+        form{
+            width: 300px;
+            margin: auto;
+            border: groove 5pt #000000;
+            padding: 5px;
+            border-radius: 10px;
+        }
+
+        input{
+            margin: 5px;
+            font-size: 10pt;
+        }
+
+    </style>
+</head>
+<body>
+    <form name = "calc">
+        <div class="div-row">
+            <input type="text" name="answer" id="answer">
+        </div>
+
+        <div class="div-row">
+            <input type="button" value="0" onclick="answer.value+='0'">
+            <input type="button" value="1" onclick="answer.value+='1'">
+            <input type="button" value="2" onclick="answer.value+='2'">
+            <input type="reset" value="C">
+        </div>
+
+        <div class="div-row">
+            <input type="button" value="3" onclick="answer.value+='3'">
+            <input type="button" value="4" onclick="answer.value+='4'">
+            <input type="button" value="5" onclick="answer.value+='5'">
+            <input type="button" value="+" onclick="answer.value+='+'" onmouseover="this.style.backgroundColor='lightblue'" onmouseout="this.style.backgroundColor=''">
+        </div>
+
+        <div class="div-row">
+            <input type="button" value="6" onclick="answer.value+='6'">
+            <input type="button" value="7" onclick="answer.value+='7'">
+            <input type="button" value="8" onclick="answer.value+='8'">
+            <input type="button" value="-" onclick="answer.value+='-'">
+        </div>
+
+        <div class="div-row">
+            <input type="button" value="9" onclick="answer.value+='9'">
+            <input type="button" value="*" onclick="answer.value+='*'">
+            <input type="button" value="/" onclick="answer.value+='/'">
+            <input type="button" value="%" onclick="answer.value+='%'">
+        </div>
+
+        <div class="div-row">
+            <input type="button" value="^2" onclick="answer.value+='**2'">
+            <input type="button" value="sqrt" onclick="answer.value+='**0.5'">
+            <input type="button" value="." onclick="answer.value+='.'">
+            <input type="button" value="=" onclick="answer.value=eval(answer.value)">
+        </div>
+
+        <div class="div-footer">
+            <br>
+            S, 1CR23CS, C1
+        </div>
+
+
+    </form>
+</body>
+</html>

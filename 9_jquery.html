@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>jQuery Simple Example</title>
+
+    <!-- jQuery CDN -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+    <style>
+        #box {
+            width: 100px;
+            height: 100px;
+            background-color: blue;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Paragraph and List -->
+    <p id="para">This is a paragraph.</p>
+
+    <ul id="list">
+        <li>Item 1</li>
+        <li>Item 2</li>
+    </ul>
+
+    <!-- Div for animation -->
+    <div id="box"></div>
+
+    <!-- Buttons -->
+    <button id="appendBtn">Append</button>
+    <button id="animateBtn">Animate</button>
+
+    <script>
+        $(document).ready(function () {
+
+            // a) Append content
+            $("#appendBtn").click(function () {
+                $("#para").append(" Added text.");
+                $("#list").append("<li>New Item</li>");
+            });
+
+            // b) Animate CSS state
+            // c) Change color of animated div
+            $("#animateBtn").click(function () {
+                $("#box").animate({
+                    width: "200px",
+                    height: "200px"
+                }, function () {
+                    $(this).css("background-color", "green");
+                });
+            });
+
+        });
+    </script>
+
+</body>
+</html>

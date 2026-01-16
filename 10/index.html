@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AJAX Example</title>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+    <style>
+        body { font-family: Arial; }
+        button { margin: 5px 0; }
+    </style>
+</head>
+
+<body>
+
+<h3>AJAX Output</h3>
+
+<button onclick="loadText()">AJAX without jQuery</button>
+<div id="out1"></div>
+
+<button onclick="loadTextJQ()">AJAX with jQuery</button>
+<div id="out2"></div>
+
+<button onclick="loadJSON()">getJSON()</button>
+<div id="out3"></div>
+
+<button onclick="parseJSON()">parseJSON()</button>
+<div id="out4"></div>
+
+<script>
+    // a) AJAX without jQuery
+    function loadText() {
+        var x = new XMLHttpRequest();
+        x.open("GET", "data.txt");
+        x.onload = function () {
+            out1.innerHTML = x.responseText;
+        };
+        x.send();
+    }
+
+    // b) AJAX with jQuery
+    function loadTextJQ() {
+        $.ajax({
+            url: "data.txt",
+            success: function (data) {
+                out2.innerHTML = data;
+            }
+        });
+    }
+
+    // c) getJSON()
+    function loadJSON() {
+        $.getJSON("data.json", function (d) {
+            out3.innerHTML = d.name + " - " + d.age;
+        });
+    }
+
+    // d) parseJSON()
+    function parseJSON() {
+        var text = '{"city":"Bangalore","pincode":560001}';
+        var obj = $.parseJSON(text);
+        out4.innerHTML = obj.city + " - " + obj.pincode;
+    }
+</script>
+
+</body>
+</html>

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hackathon Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="container">
+        <form method="get" action="#">
+            <table>
+                <caption>Hackathon Registration Form</caption>
+
+                <tr>
+                    <th><label for="fullname">Full Name</label></th>
+                    <td><input type="text" name="fullname" id="fullname" required></td>
+                </tr>
+
+                <tr>
+                    <th><label for="email">Email Id</label></th>
+                    <td><input type="email" name="email" id="email" required></td>
+                </tr>
+
+                <tr>
+                    <th><label for="phno">Phone Number</label></th>
+                    <td><input type="tel" name="phno" id="phno" required></td>
+                </tr>
+
+                <tr>
+                    <th><label for="dob">Date of Birth</label></th>
+                    <td><input type="date" name="dob" id="dob" required></td>
+                </tr>
+
+                <tr>
+                    <th>Gender</th>
+                    <td>
+                        <input type="radio" name="gender" value="Male"> Male
+                        <input type="radio" name="gender" value="Female"> Female
+                    </td>
+                </tr>
+
+                <tr>
+                    <th>Languages Known</th>
+                    <td>
+                        <input type="checkbox" name="lang" value="C"> C
+                        <input type="checkbox" name="lang" value="C++"> C++
+                        <input type="checkbox" name="lang" value="Python"> Python
+                        <input type="checkbox" name="lang" value="Java"> Java
+                    </td>
+                </tr>
+
+                <tr>
+                    <th><label for="college">Select College</label></th>
+                    <td>
+                        <select name="college" id="college">
+                            <option>AMC College of Engineering</option>
+                            <option>BMS College of Engineering</option>
+                            <option>CMR Institute of Technology</option>
+                        </select>
+                    </td>
+                </tr>
+
+                <tr>
+                    <th><label for="teamsize">Team Size</label></th>
+                    <td><input type="number" id="teamsize" name="teamsize" min="1" max="5"></td>
+                </tr>
+
+                <tr>
+                    <th><label for="exp">Programming Expertise</label></th>
+                    <td><input type="range" name="exp" id="exp" min="1" max="10" step="1"></td>
+                </tr>
+
+                <tr>
+                    <th><label for="remarks">Remarks</label></th>
+                    <td><textarea name="remarks" id="remarks" rows="3"></textarea></td>
+                </tr>
+
+                <tr>
+                    <td colspan="2">
+                        <fieldset>
+                            <legend>Declaration</legend>
+                            I have read the terms and condition, and I will be held responsible for any false information given.
+                            <br>
+                            <input type="checkbox" name="declaration" value="declaration"> I agree
+                        </fieldset>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td colspan="2" style="text-align: center;">
+                        <input type="submit" value="Submit">
+                        <input type="reset" value="Reset">
+                    </td>
+                </tr>
+
+                <tr>
+                    <th colspan="2" style="text-align: right;">
+                        <br> S, 1CR23CS, C1
+                    </th>
+                </tr>
+
+            </table>
+        </form>
+    </div>
+</body>
+</html>
